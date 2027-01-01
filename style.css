@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+min-height: 100vh;
+background:
+radial-gradient(circle at 50% 20%, #29204a 0%, transparent 40%),
+linear-gradient(135deg, #050510, #101020, #030308);
+color: white;
+font-family: 'Poppins', sans-serif;
+overflow-x: hidden;
+}
+
+.stars {
+position: fixed;
+inset: 0;
+pointer-events: none;
+background-image:
+radial-gradient(white 1px, transparent 1px),
+radial-gradient(#a78bfa 1px, transparent 1px);
+background-size: 75px 75px, 110px 110px;
+background-position: 0 0, 35px 40px;
+opacity: 0.25;
+animation: starsMove 25s linear infinite;
+}
+
+@keyframes starsMove {
+to { transform: translateY(-75px); }
+}
+
+.container {
+width: min(90%, 650px);
+margin: auto;
+padding: 65px 0 35px;
+text-align: center;
+position: relative;
+}
+
+.badge {
+display: inline-block;
+border: 1px solid #a78bfa;
+color: #c4b5fd;
+padding: 9px 18px;
+border-radius: 30px;
+font-size: 11px;
+letter-spacing: 3px;
+margin-bottom: 35px;
+}
+
+h1 {
+font-family: 'Orbitron', sans-serif;
+font-size: clamp(38px, 10vw, 65px);
+line-height: 1.2;
+font-weight: 800;
+text-shadow: 0 0 25px #8b5cf6;
+}
+
+h1 span {
+color: #a78bfa;
+}
+
+.subtitle {
+font-size: 10px;
+letter-spacing: 3px;
+color: #aaa0d0;
+margin-top: 18px;
+}
+
+.divider {
+width: 90px;
+height: 3px;
+background: #a78bfa;
+margin: 35px auto;
+box-shadow: 0 0 15px #a78bfa;
+}
+
+h2 {
+font-size: 25px;
+margin-bottom: 18px;
+}
+
+.message {
+color: #c8c5d8;
+line-height: 1.9;
+font-size: 15px;
+}
+
+.mission {
+margin: 35px 0;
+padding: 25px;
+border: 1px solid #49406b;
+border-radius: 18px;
+background: rgba(30, 25, 55, 0.55);
+box-shadow: 0 0 30px rgba(139, 92, 246, 0.12);
+}
+
+.mission h3 {
+color: #c4b5fd;
+margin-bottom: 18px;
+letter-spacing: 2px;
+font-size: 15px;
+}
+
+.mission p {
+margin: 13px 0;
+color: #ddd6fe;
+font-size: 14px;
+}
+
+button {
+padding: 16px 25px;
+border: none;
+border-radius: 10px;
+background: linear-gradient(90deg, #7c3aed, #4f46e5);
+color: white;
+font-weight: 700;
+letter-spacing: 1px;
+cursor: pointer;
+box-shadow: 0 0 25px #7c3aed66;
+transition: 0.3s;
+}
+
+button:hover {
+transform: scale(1.06);
+box-shadow: 0 0 35px #a78bfa;
+}
+
+.hidden {
+display: none;
+}
+
+#surprise {
+margin-top: 35px;
+padding: 30px 20px;
+border: 1px solid #a78bfa;
+border-radius: 18px;
+background: rgba(90, 50, 150, 0.18);
+animation: reveal 0.8s ease;
+}
+
+#surprise p {
+color: #ddd6fe;
+line-height: 1.9;
+}
+
+#surprise h1 {
+font-size: 35px;
+margin-top: 25px;
+}
+
+@keyframes reveal {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+footer {
+margin-top: 55px;
+font-size: 9px;
+letter-spacing: 3px;
+color: #77718f;
+}
